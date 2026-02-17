@@ -133,6 +133,10 @@ export default function Hero() {
             <span className="font-mono text-[12px] uppercase tracking-[0.3em] text-white/30">
               Cultura AI First
             </span>
+            <div className="h-3 w-px bg-white/10" />
+            <span className="font-mono text-[12px] uppercase tracking-[0.2em] text-white/20">
+              Shark Tank Brasil
+            </span>
           </div>
 
           {/* Tagline */}

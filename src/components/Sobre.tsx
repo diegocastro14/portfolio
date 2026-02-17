@@ -190,20 +190,32 @@ export default function Sobre() {
           {/* Companies */}
           {siteConfig.companies.map((company, i) => {
             const isExternal = company.url !== "#";
+            const isSharkTank = company.tagline === "Shark Tank Brasil";
             const Tag = isExternal ? "a" : "div";
             const linkProps = isExternal ? { href: company.url, target: "_blank" as const, rel: "noopener noreferrer" } : {};
             return (
               <AppleCard key={company.name} className="md:col-span-4" delay={i * 100}>
                 <Tag
                   {...linkProps}
-                  className="gradient-border card-hover group relative overflow-hidden rounded-2xl bg-white/[0.015] p-8 block h-full"
+                  className={`gradient-border card-hover group relative overflow-hidden rounded-2xl p-8 block h-full ${
+                    isSharkTank
+                      ? "bg-white/[0.04] border border-white/[0.1] shadow-[0_0_60px_rgba(255,255,255,0.03)]"
+                      : "bg-white/[0.015]"
+                  }`}
                 >
+                  {isSharkTank && (
+                    <div className="absolute -top-16 left-1/2 -translate-x-1/2 h-32 w-32 rounded-full bg-white/[0.05] blur-[50px] animate-glow-pulse" />
+                  )}
                   <div className="gradient-radial-center pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-700 group-hover:opacity-100" />
                   <div className="relative flex h-full flex-col justify-between">
                     <div>
                       <div className="flex items-center justify-between">
                         <div className="flex items-center gap-3">
-                          <div className="h-10 w-10 rounded-xl border border-white/[0.08] bg-white/[0.03] flex items-center justify-center overflow-hidden">
+                          <div className={`h-10 w-10 rounded-xl border flex items-center justify-center overflow-hidden ${
+                            isSharkTank
+                              ? "border-white/[0.12] bg-white/[0.06]"
+                              : "border-white/[0.08] bg-white/[0.03]"
+                          }`}>
                             {company.logo ? (
                               <img src={company.logo} alt={`${company.name} logo`} className="h-7 w-7 object-contain" />
                             ) : (
@@ -211,19 +223,25 @@ export default function Sobre() {
                             )}
                           </div>
                           <div>
-                            <p className="text-lg font-bold tracking-tight text-white/80 group-hover:text-white transition-colors duration-500">{company.name}</p>
+                            <p className={`text-lg font-bold tracking-tight group-hover:text-white transition-colors duration-500 ${isSharkTank ? "text-white/90" : "text-white/80"}`}>{company.name}</p>
                             <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/25">{company.role}</p>
                           </div>
                         </div>
+                        {isSharkTank && (
+                          <span className="inline-flex items-center gap-1.5 rounded-full border border-white/[0.12] bg-white/[0.06] px-3 py-1 text-[9px] font-bold uppercase tracking-[0.2em] text-white/50">
+                            <span className="h-1.5 w-1.5 rounded-full bg-white/60 animate-pulse" />
+                            TV
+                          </span>
+                        )}
                         {isExternal && (
                           <svg className="h-4 w-4 text-white/15 -rotate-45 transition-all duration-500 group-hover:text-white/40 group-hover:rotate-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
                             <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                           </svg>
                         )}
                       </div>
-                      <p className="mt-4 text-[14px] font-light leading-[1.8] text-white/30 group-hover:text-white/40 transition-colors duration-500">{company.description}</p>
+                      <p className={`mt-4 text-[14px] font-light leading-[1.8] group-hover:text-white/40 transition-colors duration-500 ${isSharkTank ? "text-white/35" : "text-white/30"}`}>{company.description}</p>
                     </div>
-                    <p className="mt-4 font-mono text-[11px] italic text-white/15 group-hover:text-white/25 transition-colors duration-500">&ldquo;{company.tagline}&rdquo;</p>
+                    <p className={`mt-4 font-mono text-[11px] italic group-hover:text-white/25 transition-colors duration-500 ${isSharkTank ? "text-white/25" : "text-white/15"}`}>&ldquo;{company.tagline}&rdquo;</p>
                   </div>
                 </Tag>
               </AppleCard>
