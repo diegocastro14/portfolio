@@ -54,7 +54,7 @@ export default function Depoimentos() {
     <section
       id="depoimentos"
       ref={parallaxRef as React.RefObject<HTMLElement>}
-      className="relative overflow-hidden bg-black px-6 py-44 lg:px-8"
+      className="relative overflow-hidden bg-black px-6 py-24 md:py-44 lg:px-8"
     >
       <div className="divider absolute top-0 left-0 right-0" />
 
@@ -73,7 +73,7 @@ export default function Depoimentos() {
 
       {/* Quote marks — large decorative */}
       <div
-        className="pointer-events-none absolute left-[10%] top-[20%] text-[300px] font-serif leading-none text-white/[0.015] select-none"
+        className="pointer-events-none absolute left-[10%] top-[20%] hidden text-[300px] font-serif leading-none text-white/[0.015] select-none sm:block"
         style={{
           transform: `translateY(${lerp(40, -40, progress)}px)`,
         }}
@@ -81,7 +81,7 @@ export default function Depoimentos() {
         &ldquo;
       </div>
       <div
-        className="pointer-events-none absolute right-[10%] bottom-[20%] text-[300px] font-serif leading-none text-white/[0.015] select-none"
+        className="pointer-events-none absolute right-[10%] bottom-[20%] hidden text-[300px] font-serif leading-none text-white/[0.015] select-none sm:block"
         style={{
           transform: `translateY(${lerp(-40, 40, progress)}px) rotate(180deg)`,
         }}
@@ -107,7 +107,7 @@ export default function Depoimentos() {
           ref={cardRef as React.RefObject<HTMLDivElement>}
           style={cardStyle}
         >
-          <div className="relative overflow-hidden rounded-3xl border border-white/[0.06] bg-white/[0.02] px-10 py-16 md:px-16 md:py-20 backdrop-blur-sm">
+          <div className="relative overflow-hidden rounded-2xl border border-white/[0.06] bg-white/[0.02] px-6 py-10 sm:rounded-3xl sm:px-10 sm:py-16 md:px-16 md:py-20 backdrop-blur-sm">
             <div className="gradient-radial-center pointer-events-none absolute inset-0 opacity-30" />
 
             {/* Parallax decorative dots */}
@@ -133,7 +133,7 @@ export default function Depoimentos() {
 
               {/* Quote */}
               <blockquote className="text-center">
-                <p className="text-[22px] font-light leading-[1.8] text-white/50 md:text-[26px] md:leading-[1.7]">
+                <p className="text-[18px] font-light leading-[1.7] text-white/50 sm:text-[22px] sm:leading-[1.8] md:text-[26px] md:leading-[1.7]">
                   &ldquo;{t.quote}&rdquo;
                 </p>
               </blockquote>

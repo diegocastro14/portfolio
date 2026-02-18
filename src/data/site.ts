@@ -37,7 +37,7 @@ export const siteConfig = {
       name: "PremiaPão",
       role: "Founder",
       url: "#",
-      logo: "",
+      logo: "/logo-premiapao.svg",
       description: "Rede de franquias com 2.000+ unidades — destaque no Shark Tank Brasil",
       tagline: "Shark Tank Brasil",
     },
@@ -75,13 +75,6 @@ export const siteConfig = {
       icon: "channels",
       image: "/services/omnichannel.jpg",
       features: ["WhatsApp Business API", "Chatbots inteligentes", "Campanhas automatizadas", "Analytics em tempo real"],
-    },
-    {
-      title: "Produtos Digitais",
-      description: "Construção de produtos digitais do zero ao scale. SaaS, plataformas e aplicações com tecnologia de ponta.",
-      icon: "product",
-      image: "/services/products.jpg",
-      features: ["MVP em semanas", "Arquitetura escalável", "Design system", "Deploy contínuo"],
     },
   ],
   timeline: [

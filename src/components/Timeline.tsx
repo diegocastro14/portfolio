@@ -97,6 +97,13 @@ function TimelineItem({ item, index, total }: {
                 </span>
               )}
 
+              {/* Mobile year badge */}
+              <div className="mb-3 md:hidden">
+                <span className="inline-flex items-center rounded-full border border-white/[0.08] bg-white/[0.03] px-3 py-1 font-mono text-[10px] font-bold tracking-wider text-white/40">
+                  {item.year}
+                </span>
+              </div>
+
               <div className={`flex items-center gap-3 ${isLeft ? "md:justify-end" : ""}`}>
                 <div className={`h-6 w-6 rounded-lg border flex items-center justify-center ${
                   item.type === "company" ? "border-white/[0.08] bg-white/[0.03] text-white/25" :
@@ -168,7 +175,7 @@ export default function Timeline() {
   });
 
   return (
-    <section id="trajetoria" className="relative overflow-hidden bg-[#030303] px-6 py-44 lg:px-8">
+    <section id="trajetoria" className="relative overflow-hidden bg-[#030303] px-6 py-24 md:py-44 lg:px-8">
       <div className="divider absolute top-0 left-0 right-0" />
 
       {/* Background */}
@@ -194,7 +201,7 @@ export default function Timeline() {
         </div>
 
         {/* Timeline items */}
-        <div className="flex flex-col gap-16 md:gap-0">
+        <div className="flex flex-col gap-8 md:gap-0">
           {siteConfig.timeline.map((item, i) => (
             <TimelineItem key={item.title} item={item} index={i} total={siteConfig.timeline.length} />
           ))}

@@ -46,7 +46,7 @@ export default function Projetos() {
         (ref as React.MutableRefObject<HTMLElement | null>).current = el;
         (parallaxRef as React.MutableRefObject<HTMLElement | null>).current = el;
       }}
-      className="relative bg-black px-6 py-44 lg:px-8"
+      className="relative bg-black px-6 py-24 md:py-44 lg:px-8"
     >
       <div className="divider absolute top-0 left-0 right-0" />
 

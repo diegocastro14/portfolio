@@ -10,7 +10,7 @@ const items = [
   "TypeScript",
   "LLMs",
   "Agentes AI",
-  "Produtos Digitais",
+  "Estrategia Digital",
   "Full Stack",
   "Cloud Native",
   "AI First",

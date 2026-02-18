@@ -92,7 +92,7 @@ export default function Hero() {
         <div className="max-w-[900px]">
           {/* Badge */}
           <div
-            className={`mb-16 transition-all duration-[1400ms] ease-[var(--easing-out-expo)] ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"}`}
+            className={`mb-8 md:mb-16 transition-all duration-[1400ms] ease-[var(--easing-out-expo)] ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"}`}
           >
             <div className="inline-flex items-center gap-3 rounded-full border border-white/[0.06] bg-white/[0.02] px-5 py-2.5 backdrop-blur-md">
               <span className="relative flex h-2 w-2">
@@ -126,15 +126,15 @@ export default function Hero() {
 
           {/* Role descriptor — monospaced accent */}
           <div
-            className={`mt-8 flex items-center gap-4 transition-all duration-[1200ms] ease-[var(--easing-out-expo)] ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
+            className={`mt-6 md:mt-8 flex flex-wrap items-center gap-3 md:gap-4 transition-all duration-[1200ms] ease-[var(--easing-out-expo)] ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
             style={{ transitionDelay: "700ms" }}
           >
-            <div className="h-px w-12 bg-gradient-to-r from-white/50 to-transparent" />
-            <span className="font-mono text-[12px] uppercase tracking-[0.3em] text-white/30">
+            <div className="h-px w-8 md:w-12 bg-gradient-to-r from-white/50 to-transparent" />
+            <span className="font-mono text-[10px] md:text-[12px] uppercase tracking-[0.2em] md:tracking-[0.3em] text-white/30">
               Cultura AI First
             </span>
-            <div className="h-3 w-px bg-white/10" />
-            <span className="font-mono text-[12px] uppercase tracking-[0.2em] text-white/20">
+            <div className="hidden sm:block h-3 w-px bg-white/10" />
+            <span className="font-mono text-[10px] md:text-[12px] uppercase tracking-[0.15em] md:tracking-[0.2em] text-white/20">
               Shark Tank Brasil
             </span>
           </div>
@@ -156,7 +156,7 @@ export default function Hero() {
 
           {/* CTAs */}
           <div
-            className={`mt-16 flex flex-col gap-5 sm:flex-row sm:items-center transition-all duration-[1400ms] ease-[var(--easing-out-expo)] ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
+            className={`mt-10 md:mt-16 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-5 transition-all duration-[1400ms] ease-[var(--easing-out-expo)] ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
             style={{ transitionDelay: "1300ms" }}
           >
             <a

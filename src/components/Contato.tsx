@@ -31,7 +31,7 @@ export default function Contato() {
     <section
       id="contato"
       ref={sectionRef as React.RefObject<HTMLElement>}
-      className="relative overflow-hidden bg-black px-6 py-52 lg:px-8"
+      className="relative overflow-hidden bg-black px-6 py-24 md:py-52 lg:px-8"
     >
       <div className="divider absolute top-0 left-0 right-0" />
 
@@ -58,7 +58,7 @@ export default function Contato() {
       {/* Orbital system — larger & more elaborate */}
       <div className="pointer-events-none absolute inset-0 flex items-center justify-center overflow-hidden">
         <div
-          className="relative h-[900px] w-[900px]"
+          className="relative h-[400px] w-[400px] sm:h-[600px] sm:w-[600px] md:h-[900px] md:w-[900px]"
           style={{
             opacity: lerp(0, 1, Math.min(1, progress * 2)),
             transform: `scale(${lerp(0.8, 1, progress)}) rotate(${lerp(-10, 0, progress)}deg)`,
@@ -93,7 +93,7 @@ export default function Contato() {
         {/* Main headline — Apple-style scale+blur reveal */}
         <div className="overflow-hidden">
           <h2
-            className="gradient-text font-sans text-7xl font-bold tracking-tight md:text-9xl"
+            className="gradient-text font-sans text-5xl font-bold tracking-tight sm:text-7xl md:text-9xl"
             style={{
               transform: `translateY(${titleY}px) scale(${titleScale})`,
               opacity: titleOpacity,
@@ -106,7 +106,7 @@ export default function Contato() {
         </div>
         <div className="overflow-hidden">
           <h2
-            className="text-outline font-sans text-7xl font-bold tracking-tight md:text-9xl"
+            className="text-outline font-sans text-5xl font-bold tracking-tight sm:text-7xl md:text-9xl"
             style={{
               transform: `translateY(${lerp(100, 0, Math.min(1, progress * 1.8))}px) scale(${titleScale})`,
               opacity: lerp(0, 1, Math.min(1, progress * 2)),
@@ -145,7 +145,7 @@ export default function Contato() {
         >
           <a
             href={`mailto:${siteConfig.email}?subject=Novo Projeto — [via portfolio]`}
-            className="group relative inline-flex items-center gap-3 overflow-hidden rounded-full bg-white px-14 py-5 text-[15px] font-semibold text-black transition-all duration-500 hover:shadow-[0_0_100px_rgba(255,255,255,0.15)] hover:scale-[1.03]"
+            className="group relative inline-flex items-center gap-3 overflow-hidden rounded-full bg-white px-10 py-4 text-[14px] font-semibold text-black transition-all duration-500 hover:shadow-[0_0_100px_rgba(255,255,255,0.15)] hover:scale-[1.03] sm:px-14 sm:py-5 sm:text-[15px]"
           >
             <span className="relative z-10">Enviar mensagem</span>
             <svg className="relative z-10 h-4 w-4 transition-transform duration-500 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -162,7 +162,7 @@ export default function Contato() {
           style={socialStyle}
         >
           <div className="h-12 w-px bg-gradient-to-b from-white/10 to-transparent" />
-          <div className="flex items-center gap-12">
+          <div className="flex items-center gap-6 sm:gap-8 md:gap-12">
             {[
               { name: "LinkedIn", url: siteConfig.social.linkedin },
               { name: "GitHub", url: siteConfig.social.github },

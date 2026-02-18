@@ -100,7 +100,7 @@ export default function Sobre() {
         (ref as React.MutableRefObject<HTMLElement | null>).current = el;
         (parallaxRef as React.MutableRefObject<HTMLElement | null>).current = el;
       }}
-      className="relative overflow-hidden bg-[#030303] px-6 py-44 lg:px-8"
+      className="relative overflow-hidden bg-[#030303] px-6 py-24 md:py-44 lg:px-8"
     >
       <div className="divider absolute top-0 left-0 right-0" />
 
@@ -164,7 +164,7 @@ export default function Sobre() {
 
           {/* Bio — right side with text reveal */}
           <AppleCard className="md:col-span-7 md:row-span-2" delay={100}>
-            <div className="gradient-border card-hover group relative overflow-hidden rounded-2xl bg-white/[0.015] p-10 h-full">
+            <div className="gradient-border card-hover group relative overflow-hidden rounded-2xl bg-white/[0.015] p-6 sm:p-8 md:p-10 h-full">
               <div className="bg-dots absolute inset-0 opacity-20" />
               <div className="gradient-radial-center pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-700 group-hover:opacity-100" />
               <div className="relative">
@@ -219,7 +219,7 @@ export default function Sobre() {
                             {company.logo ? (
                               <img src={company.logo} alt={`${company.name} logo`} className="h-7 w-7 object-contain" />
                             ) : (
-                              <span className="text-lg">🦈</span>
+                              <img src="/logo-premiapao.svg" alt="PremiaPão logo" className="h-7 w-7 object-contain" />
                             )}
                           </div>
                           <div>
@@ -255,7 +255,7 @@ export default function Sobre() {
                 <div className="gradient-radial-center pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-700 group-hover:opacity-100" />
                 <div className="relative flex h-full flex-col justify-between">
                   <div>
-                    <p className="gradient-text text-5xl font-bold tracking-tighter md:text-6xl">
+                    <p className="gradient-text text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
                       <AnimatedCounter target={stat.value} suffix={stat.suffix} />
                     </p>
                     <p className="mt-2 text-[11px] font-medium uppercase tracking-[0.15em] text-white/40">{stat.label}</p>
