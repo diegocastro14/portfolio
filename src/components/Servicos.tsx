@@ -75,7 +75,7 @@ function StrategyVisual({ progress }: { progress: number }) {
           strokeOpacity={0.1}
           strokeWidth={0.8}
           strokeDasharray="2 2"
-          style={{ pathLength: lerp(0, 1, progress) }}
+          strokeDashoffset={lerp(100, 0, progress)}
         />
       </svg>
       {/* Center icon */}
